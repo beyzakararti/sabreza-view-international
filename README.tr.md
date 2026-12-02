@@ -1,5 +1,3 @@
-<p align="center"><img src="docs/branding/sabreza-view.png" width="160" alt="Sabreza View"></p>
-
 <p align="center"><img src="docs/title.tr.svg" width="1200" alt="Sabreza View International — JavaScript, Rust, Kotlin, PowerShell, HTML / CSS"></p>
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
