@@ -1,6 +1,6 @@
 # Installer update and release handoff
 
-The revised Windows installer terms are prepared in the source repositories and are not yet a new binary release. Existing downloads and version claims remain unchanged. Before publication, verify the actual native wizard, readable compact terms, language choices, cancellation and the separate first-run managed-access consent on a clean Windows test machine. General terms acceptance must not enroll a device; refusal and disconnection must remain available.
+On 2 December 2026, a new Windows v0.3.14 pre-release installer was built locally with the revised terms, power controls and supplied Sabreza View logo. See the [current release and verification notes](release-v0.3.14.md). Other platform binaries remain unchanged. Clean-machine wizard, language, cancellation, upgrade/uninstall and real enrollment checks remain pending and are required before promotion to stable. General terms acceptance does not enroll a device; refusal and disconnection remain available.
 
 Build and test locally from the reviewed source commit. Keep private configuration, enrollment tokens, signing keys and device data out of Git and public artifacts. The detailed recipe is in the [International source handoff](https://github.com/beyzakararti/sabreza-view-international-source/blob/main/docs/release-handoff.md). Record the source commit, test results and SHA-256 checksums before accepting any installer for publication. Do not relabel old binaries as containing these changes.
 

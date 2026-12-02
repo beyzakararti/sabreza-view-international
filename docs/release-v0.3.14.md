@@ -2,6 +2,8 @@
 
 2 December 2026 · Windows pre-release update
 
+Source revision: `b3b1288c436dbfdf124dab0510977722f1ce1c19`. Package SHA-256 values are in the release's `SHA256SUMS.txt`; build scope is in `BUILD-INFO.json`.
+
 [English](#english) · [Deutsch](#deutsch) · [Türkçe](#turkce) · [Power setup](remote-power.md)
 
 <a id="english"></a>
