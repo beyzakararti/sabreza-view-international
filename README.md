@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/branding/sabreza-view.png" width="160" alt="Sabreza View"></p>
+
 <p align="center"><img src="docs/title.svg" width="1200" alt="Sabreza View International — JavaScript, Rust, Kotlin, PowerShell, HTML / CSS"></p>
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
@@ -20,15 +22,21 @@ Keep your home PC, projects and servers working while you stay connected from a 
 
 Leave the last tasks running at home, check your project's status outside and reconnect to your authorized workspace when needed. This film combines fictional AI-generated lifestyle scenes with the real application interface and example data. It depicts personal use; review the downloads' access and consent conditions below. English on-screen text; [subtitle files and website integration](docs/media/README.md) are provided.
 
-## Coming in December: v0.3.14
+## v0.3.14: power controls, device finding and the new logo
 
-The full v0.3.14 release (Windows, macOS, Linux and Android) is planned for **December 2026**. A [Windows-only pre-release](https://github.com/beyzakararti/sabreza-view-international/releases/tag/v0.3.14) is already available; v0.3.13 remains the latest stable version until the full release.
+The December update brings the personal edition's power controls and Codex reliability fixes into International. The updated **Windows pre-release** includes the supplied Sabreza View logo throughout the app. macOS, Linux and Android downloads below remain **v0.3.13** until fresh packages are built and verified; v0.3.13 remains the latest stable release.
 
-- **Find devices:** the local `/admin` page shows the last permitted location of a paired phone or tablet with time and accuracy radius, and can make the device ring. On the phone or tablet, Settings → Find devices turns location sharing on and shows the PC's last shared location.
-- **PC offline:** the phone keeps a local copy of the PC's last location, shown with time, accuracy and a map link when the PC is off. This is not live tracking; turning sharing off clears the server record, and an offline phone copy is cleared when the phone reconnects.
+- **Shut down or restart Windows:** the ⏻ menu requires an authenticated, unlocked session and enabled remote control. Confirm the action, with 30 seconds to cancel. Applications with unsaved work can block shutdown.
+- **Remote power-on:** save the wired Ethernet adapter's MAC/network details and a separate Wake-on-LAN helper's HTTPS address. The PC must retain power and support waking in its BIOS/UEFI and network adapter. A helper or suitable router must remain on in the same network. Ethernet alone does not guarantee wake from a full shutdown; ordinary Wi-Fi-only operation is not a supported substitute for this setup.
+- **Find devices:** view the last permitted phone/tablet or PC location with measurement time and accuracy, and request a ring. Sharing requires separate browser/system permission and updates only while the relevant page runs.
+- **PC offline:** the browser/PWA fallback retains the saved wake link, selected network details and last shared PC location. This needs a previous online visit and retained browser storage; it is not live tracking. Keep a direct bookmark to the helper as well.
+- **Reliability and identity:** Codex RPC recovery, timeout cleanup and notification-hook chaining fixes; new Windows, desktop, Android and web icon assets. New native icons reach each platform when that platform's updated package ships.
 
-Location needs browser and system permission and updates only while the page is running.
+[Windows v0.3.14 pre-release](https://github.com/beyzakararti/sabreza-view-international/releases/tag/v0.3.14) · [Release notes and verification](docs/release-v0.3.14.md#english) · [Power-on setup](docs/remote-power.md#english)
 
+<img src="docs/screenshots/power-en.png" width="720" alt="Actual English PC power menu with illustrative Ethernet details">
+
+*Actual application UI with simulated connection and network data; no physical shutdown or wake was performed for this screenshot. Power controls apply to the connected host; fleet screen controls do not add a per-device power command.*
 ## What is new in v0.3.13
 
 - Quick **Tab** and **Enter** keys in screen and fleet control; the left shortcut group collapses to a thin strip from the right toolbar in landscape fullscreen.
@@ -40,37 +48,38 @@ Location needs browser and system permission and updates only while the page is 
 
 ## Download
 
+**Updated Windows pre-release:** [v0.3.14 setup](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/Sabreza-View-Windows-x64-Setup.exe) · [v0.3.14 checksums](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/SHA256SUMS.txt). The table below is the unchanged v0.3.13 stable release.
+
 | Platform | Download |
 |---|---|
-| Windows 10/11 (x64) | [Sabreza-View-Windows-x64-Setup.exe](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Windows-x64-Setup.exe) |
-| macOS Apple Silicon | [Sabreza-View-macOS-AppleSilicon.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-macOS-AppleSilicon.dmg) |
-| macOS Intel | [Sabreza-View-macOS-Intel.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-macOS-Intel.dmg) |
-| Linux Debian/Ubuntu | [Sabreza-View-Linux-amd64.deb](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Linux-amd64.deb) |
-| Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Linux-x86_64.rpm) |
-| Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Android.apk) |
+| Windows 10/11 (x64) | [Sabreza-View-Windows-x64-Setup.exe](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Windows-x64-Setup.exe) |
+| macOS Apple Silicon | [Sabreza-View-macOS-AppleSilicon.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-macOS-AppleSilicon.dmg) |
+| macOS Intel | [Sabreza-View-macOS-Intel.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-macOS-Intel.dmg) |
+| Linux Debian/Ubuntu | [Sabreza-View-Linux-amd64.deb](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-amd64.deb) |
+| Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-x86_64.rpm) |
+| Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk) |
 
 **Android:** the phone client is rebuilt as v0.3.13 with the International name and application identity.
 
-[Release history](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256 checksums](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/SHA256SUMS.txt)
+[Release history](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256 checksums](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 
 **Sabreza View International** is the distribution for end users. It does not inherit consent or pairing from the personal installation. Windows is the primary desktop target. macOS builds are experimental and require macOS Screen Recording / Accessibility permissions. **Linux does not support screen sharing. Android is a phone client, not a phone-monitoring installer.**
 
 ## Install and consent
 
-1. Download the correct installer and check its SHA-256 against [SHA256SUMS.txt](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/SHA256SUMS.txt).
+1. Download the correct installer and check its SHA-256 against [SHA256SUMS.txt](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt).
 2. Install and open the application. Read the operator name, remote-access scope, and disconnect instructions.
 3. Choose **Accept** only if you want the described access, or **Decline**. You do not enter an enrollment key, pairing PIN, Tailscale login, or Cloudflare account for this registration.
 4. After acceptance and successful connection, the computer appears in the operator's center. Both computers need internet access and the center must be running. If enrollment fails, the application displays an error; retry after connectivity is restored.
 5. To stop, open the consent page (`http://127.0.0.1:7377/consent` on the installed computer) and choose **Disconnect**. Closing a window alone is not the same as withdrawing consent.
 
-## Installer terms update — not yet released
+## Windows v0.3.14 installation terms
 
-The next Windows installer is configured to show general terms and conditions inside the native setup wizard, using a compact, readable, scrollable document. It begins with software use, user responsibilities and service limitations. A later section explains managed access through Kararti is Watching, its scope and how to withdraw permission.
+The updated Windows pre-release includes general terms inside the native setup wizard, as a compact, scrollable document. It starts with software use, user responsibilities and service limitations, then explains managed access through Kararti is Watching and withdrawal of consent.
 
-Accepting the installation terms does not register the computer or authorize remote access. Managed installations retain a separate explicit first-run choice, including **Decline** and **Disconnect**. The consent checkbox starts unchecked. The personal edition remains separate.
+Accepting the installation terms does not enroll the computer or authorize remote access. The separate first-run consent starts unchecked and retains **Decline** and **Disconnect**. Personal installations use their own identity and data. The installer is unsigned and may trigger Windows security prompts.
 
-This is a source update; no new installer has been built or published for it. The downloads above retain their existing release behavior. Native Windows installation and first-run consent must be verified before publication. Older v0.3.12 consent screenshots have been removed from this current walkthrough because they do not show the upcoming wizard. See the [release handoff](docs/release-handoff.md).
-
+The installer was built locally; automated consent checks passed. Clean-machine installation, upgrade/uninstall and real enrollment verification remain pending. See [v0.3.14 verification and limitations](docs/release-v0.3.14.md#english). The stable v0.3.13 downloads retain their original behavior.
 ## Connection and privacy
 
 The connection helper is bundled and verified during the build. Desktop traffic uses an outbound Cloudflare Tunnel; registration reaches the operator's Tailscale Funnel gateway. These services carry the connection traffic. The center's management UI is not published through the registration gateway.

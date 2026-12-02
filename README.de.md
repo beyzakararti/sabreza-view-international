@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/branding/sabreza-view.png" width="160" alt="Sabreza View"></p>
+
 <p align="center"><img src="docs/title.de.svg" width="1200" alt="Sabreza View International — JavaScript, Rust, Kotlin, PowerShell, HTML / CSS"></p>
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
@@ -20,15 +22,21 @@ Lassen Sie Ihren PC, Ihre Projekte und Server zu Hause weiterarbeiten und bleibe
 
 Lass die letzten Aufgaben zu Hause laufen, prüfe unterwegs den Projektstand und verbinde dich bei Bedarf mit deinem autorisierten Arbeitsplatz. Der Film verbindet fiktive KI-generierte Alltagsszenen mit der echten Anwendungsoberfläche und Beispieldaten. Er zeigt persönliche Nutzung; die Zugriffs- und Zustimmungsbedingungen der Downloads stehen unten. Englische Einblendungen; [Untertiteldateien und Website-Einbindung](docs/media/README.md) liegen bei.
 
-## Im Dezember: v0.3.14
+## v0.3.14: PC-Energie, Gerätesuche und neues Logo
 
-Die vollständige Version v0.3.14 (Windows, macOS, Linux und Android) ist für **Dezember 2026** geplant. Eine [Vorabversion nur für Windows](https://github.com/beyzakararti/sabreza-view-international/releases/tag/v0.3.14) ist bereits verfügbar; bis zur vollständigen Version bleibt v0.3.13 die aktuelle stabile Version.
+Das Dezember-Update übernimmt die Energieoptionen und Codex-Zuverlässigkeitskorrekturen der persönlichen Edition in International. Die aktualisierte **Windows-Vorabversion** verwendet das bereitgestellte Sabreza-View-Logo. Die Downloads für macOS, Linux und Android bleiben **v0.3.13**, bis neue Pakete gebaut und geprüft sind. v0.3.13 bleibt die aktuelle stabile Version.
 
-- **Geräte finden:** Die lokale Seite `/admin` zeigt den zuletzt freigegebenen Standort eines gekoppelten Telefons oder Tablets mit Zeit und Genauigkeitsradius und kann das Gerät klingeln lassen. Auf Telefon oder Tablet schaltet Einstellungen → Geräte finden die Standortfreigabe ein und zeigt den zuletzt geteilten PC-Standort.
-- **PC offline:** Das Telefon speichert eine lokale Kopie des letzten PC-Standorts und zeigt sie bei ausgeschaltetem PC mit Zeit, Genauigkeit und Kartenlink an. Keine Live-Ortung; beim Beenden der Freigabe wird der Servereintrag gelöscht. Eine Offline-Kopie auf dem Telefon wird bei erneuter Verbindung entfernt.
+- **Windows herunterfahren oder neu starten:** Das ⏻-Menü erfordert eine authentifizierte, entsperrte Sitzung und aktivierte Fernsteuerung. Nach Bestätigung bleiben 30 Sekunden zum Abbrechen. Ungespeicherte Arbeit kann das Herunterfahren blockieren.
+- **Aus der Ferne einschalten:** MAC-/Netzwerkdaten des kabelgebundenen Ethernet-Adapters und die HTTPS-Adresse eines separaten Wake-on-LAN-Helfers speichern. Stromversorgung sowie Unterstützung in BIOS/UEFI und Netzwerkkarte sind erforderlich. Ein Helfer oder geeigneter Router muss im selben Netzwerk eingeschaltet bleiben. Ethernet allein garantiert kein Aufwecken aus vollständigem Herunterfahren; eine gewöhnliche reine WLAN-Verbindung ersetzt diese Einrichtung nicht.
+- **Geräte finden:** Letzten freigegebenen Telefon-/Tablet- oder PC-Standort mit Messzeit und Genauigkeit ansehen und ein Klingeln anfordern. Die Freigabe erfordert gesonderte Browser-/Systemberechtigung und aktualisiert sich nur bei laufender Seite.
+- **PC offline:** Die Browser-/PWA-Ersatzseite zeigt gespeicherten Helfer-Link, ausgewählte Netzwerkdaten und letzten PC-Standort. Dafür sind ein vorheriger Online-Besuch und erhaltene Browserdaten nötig. Keine Live-Ortung; den Helfer zusätzlich direkt als Lesezeichen speichern.
+- **Zuverlässigkeit und Gestaltung:** Codex-RPC-Wiederherstellung, Bereinigung bei Zeitüberschreitungen und verkettete Benachrichtigungs-Hooks; neue Desktop-, Android- und Web-Symbole. Native Symbole erscheinen mit dem jeweiligen aktualisierten Plattformpaket.
 
-Der Standort erfordert Browser- und Systemberechtigung und wird nur aktualisiert, solange die Seite läuft.
+[Windows-Vorabversion v0.3.14](https://github.com/beyzakararti/sabreza-view-international/releases/tag/v0.3.14) · [Versionshinweise und Prüfung](docs/release-v0.3.14.md#deutsch) · [Einschalten einrichten](docs/remote-power.md#deutsch)
 
+<img src="docs/screenshots/power-de.png" width="720" alt="Echtes deutsches PC-Energiemenü mit beispielhaften Ethernet-Daten">
+
+*Echte Oberfläche mit simulierten Verbindungs- und Netzwerkdaten; für dieses Bild wurde kein PC heruntergefahren oder aufgeweckt. Die Energieoptionen betreffen den verbundenen Host; die Flottenansicht erhält dadurch keinen eigenen Energiebefehl je Gerät.*
 ## Neu in v0.3.13
 
 - Schnelltasten für **Tab** und **Eingabe** in Bildschirm- und Flottensteuerung; im Querformat lässt sich die linke Tastengruppe über die rechte Werkzeugleiste zu einem schmalen Streifen einklappen.
@@ -48,37 +56,38 @@ Wenn Sie die Erklärung in der App akzeptieren, kann der Betreiber im Rahmen der
 
 ## Download
 
+**Aktualisierte Windows-Vorabversion:** [v0.3.14 Setup](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/Sabreza-View-Windows-x64-Setup.exe) · [v0.3.14 Prüfsummen](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/SHA256SUMS.txt). Die folgende Tabelle enthält unverändert die stabile Version v0.3.13.
+
 | Platform | Download |
 |---|---|
-| Windows 10/11 (x64) | [Sabreza-View-Windows-x64-Setup.exe](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Windows-x64-Setup.exe) |
-| macOS Apple Silicon | [Sabreza-View-macOS-AppleSilicon.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-macOS-AppleSilicon.dmg) |
-| macOS Intel | [Sabreza-View-macOS-Intel.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-macOS-Intel.dmg) |
-| Linux Debian/Ubuntu | [Sabreza-View-Linux-amd64.deb](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Linux-amd64.deb) |
-| Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Linux-x86_64.rpm) |
-| Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Android.apk) |
+| Windows 10/11 (x64) | [Sabreza-View-Windows-x64-Setup.exe](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Windows-x64-Setup.exe) |
+| macOS Apple Silicon | [Sabreza-View-macOS-AppleSilicon.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-macOS-AppleSilicon.dmg) |
+| macOS Intel | [Sabreza-View-macOS-Intel.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-macOS-Intel.dmg) |
+| Linux Debian/Ubuntu | [Sabreza-View-Linux-amd64.deb](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-amd64.deb) |
+| Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-x86_64.rpm) |
+| Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk) |
 
 **Android:** Der Smartphone-Client wurde als v0.3.13 mit dem International-Namen und einer eigenen App-Identität neu gebaut.
 
-[Versionen](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256-Prüfsummen](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/SHA256SUMS.txt)
+[Versionen](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256-Prüfsummen](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 
 **Sabreza View International** ist die Version für Endnutzer. Sie übernimmt weder Zustimmung noch Kopplung aus der persönlichen Installation. Windows ist das primäre Desktop-Ziel. macOS ist experimentell und benötigt zusätzliche macOS-Freigaben für Bildschirmaufnahme / Bedienungshilfen. **Linux unterstützt keine Bildschirmfreigabe. Android ist ein Smartphone-Client, kein Installer zur Überwachung des Telefons.**
 
 ## Installation und Zustimmung
 
-1. Laden Sie das passende Paket herunter und vergleichen Sie SHA-256 mit [SHA256SUMS.txt](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/SHA256SUMS.txt).
+1. Laden Sie das passende Paket herunter und vergleichen Sie SHA-256 mit [SHA256SUMS.txt](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt).
 2. Installieren und öffnen Sie die App. Lesen Sie Betreibername, Zugriffsrechte und die Anleitung zum Trennen.
 3. Wählen Sie bewusst **Akzeptieren** oder **Ablehnen**. Für diese Registrierung benötigen Sie keinen Beitrittsschlüssel, keine Kopplungs-PIN und kein Tailscale- oder Cloudflare-Konto.
 4. Nach Zustimmung und erfolgreicher Verbindung erscheint der Computer in der Zentrale. Beide Computer benötigen Internet; die Zentrale muss laufen. Bei einem Fehler versuchen Sie es erneut, sobald die Verbindung wieder funktioniert.
 5. Öffnen Sie zum Beenden die Zustimmungsseite auf dem installierten Computer (`http://127.0.0.1:7377/consent`) und wählen Sie **Verbindung trennen**. Nur das Fenster zu schließen widerruft die Zustimmung nicht.
 
-## Aktualisierte Installationsbedingungen — noch nicht veröffentlicht
+## Installationsbedingungen unter Windows v0.3.14
 
-Der nächste Windows-Installer ist dafür konfiguriert, allgemeine Nutzungsbedingungen im nativen Installationsassistenten als kompakten, lesbaren und scrollbar dargestellten Text anzuzeigen. Der Text beginnt mit Softwarenutzung, Nutzerpflichten und Leistungsgrenzen. Ein späterer Abschnitt erläutert den verwalteten Zugriff über Kararti is Watching, dessen Umfang und den Widerruf der Zustimmung.
+Die aktualisierte Windows-Vorabversion enthält allgemeine Bedingungen im nativen Installationsassistenten als kompaktes, scrollbar lesbares Dokument. Es beginnt mit Nutzung, Verantwortung und Leistungsgrenzen und erläutert anschließend den verwalteten Zugriff durch Kararti is Watching und den Widerruf.
 
-Die Annahme der Installationsbedingungen registriert den Computer nicht und erlaubt keinen Fernzugriff. Bei verwalteten Installationen bleibt eine gesonderte ausdrückliche Entscheidung beim ersten Start erforderlich, einschließlich **Ablehnen** und **Verbindung trennen**. Das Kontrollkästchen ist zunächst nicht aktiviert. Die persönliche Edition bleibt getrennt.
+Die Annahme der Bedingungen registriert den PC nicht und erteilt keine Fernzugriffsberechtigung. Die gesonderte Zustimmung beim ersten Start ist zunächst nicht ausgewählt; **Ablehnen** und **Verbindung trennen** bleiben verfügbar. Persönliche Installationen behalten ihre eigene Identität und Daten. Das Installationspaket ist unsigniert; Windows kann warnen.
 
-Dies ist eine Quellcodeänderung; dafür wurde noch kein neuer Installer gebaut oder veröffentlicht. Die Downloads oben behalten das Verhalten ihrer bestehenden Versionen. Vor Veröffentlichung müssen der echte Windows-Installationsablauf und die Zustimmung beim ersten Start geprüft werden. Die früheren Zustimmungsbilder aus v0.3.12 wurden aus dieser aktuellen Anleitung entfernt, da sie den kommenden Assistenten nicht zeigen. Siehe [Übergabe zur Veröffentlichung](docs/release-handoff.md).
-
+Der Installer wurde lokal gebaut; automatisierte Zustimmungstests bestanden. Neuinstallation, Upgrade/Deinstallation und echte Registrierung auf einem Testgerät stehen aus. Siehe [Prüfung und Grenzen von v0.3.14](docs/release-v0.3.14.md#deutsch). Die stabilen Downloads von v0.3.13 behalten ihr ursprüngliches Verhalten.
 ## Verbindung und Datenschutz
 
 Das Verbindungsprogramm ist enthalten und wird beim Build anhand einer Prüfsumme kontrolliert. Desktop-Verkehr läuft über einen ausgehenden Cloudflare Tunnel; die Registrierung erreicht das Tailscale-Funnel-Gateway des Betreibers. Diese Dienste transportieren den Verbindungsverkehr. Die Verwaltungsoberfläche der Zentrale wird nicht über das Registrierungsgateway veröffentlicht.

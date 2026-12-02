@@ -40,3 +40,8 @@ The `en`, `de` and `tr` prefixes identify the selected interface language. Exist
 All conversations, project paths and test results are illustrative. No private conversations, credentials or actual device identifiers are included. The operator name is the configured public product identity.
 
 See [capture-info.json](capture-info.json) for the earlier source revision and capture dimensions.
+
+
+## v0.3.14 power panels — 2 December 2026
+
+`power-en.png`, `power-de.png` and `power-tr.png` show actual application UI in an isolated Chromium browser, captured by `tests/power-browser.mjs` in the International source. The Ethernet adapter, address and connection status are fixtures. Shutdown/cancel responses are simulated; no real machine was powered off or woken. The supplied Sabreza View logo appears in the header. These images do not validate native installation or physical Wake-on-LAN.

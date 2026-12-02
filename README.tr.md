@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/branding/sabreza-view.png" width="160" alt="Sabreza View"></p>
+
 <p align="center"><img src="docs/title.tr.svg" width="1200" alt="Sabreza View International — JavaScript, Rust, Kotlin, PowerShell, HTML / CSS"></p>
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
@@ -20,15 +22,21 @@ Evdeki güçlü PC'niz, projeleriniz ve sunucularınız çalışmaya devam ederk
 
 Evde son görevlerini bırak, dışarıdayken projenin durumunu gör ve gerektiğinde yetkili çalışma alanına bağlan. Film; yapay zekâyla oluşturulmuş kurmaca yaşam sahnelerini, örnek verilerle gerçek uygulama arayüzünü birleştirir. Kişisel kullanım senaryosudur; indirmelerin erişim ve onay koşullarını aşağıdan inceleyin. Film dili İngilizcedir. [Altyazılar ve web sitesinde kullanım](docs/media/README.md).
 
-## Aralıkta geliyor: v0.3.14
+## v0.3.14: güç kontrolü, cihaz bulma ve yeni logo
 
-v0.3.14'ün tam sürümü (Windows, macOS, Linux ve Android) **Aralık 2026** için planlanıyor. [Yalnızca Windows ön sürümü](https://github.com/beyzakararti/sabreza-view-international/releases/tag/v0.3.14) şimdiden indirilebilir; tam sürüm çıkana kadar son kararlı sürüm v0.3.13'tür.
+Aralık güncellemesi, kişisel sürümdeki güç kontrollerini ve Codex kararlılık düzeltmelerini International'a getiriyor. Güncellenmiş **Windows ön sürümü**, gönderilen Sabreza View logosunu kullanıyor. macOS, Linux ve Android indirmeleri, yeni paketleri derlenip doğrulanana kadar **v0.3.13** olarak kalıyor. Son kararlı sürüm v0.3.13'tür.
 
-- **Cihazları bul:** Yerel `/admin` sayfası eşleşmiş telefon/tabletin son izinli konumunu zaman ve doğruluk yarıçapıyla gösterir ve cihazı çaldırabilir. Telefonda/tablette Ayarlar → Cihazları bul'dan konum paylaşımı açılır ve PC'nin son paylaşılan konumu görülür.
-- **PC çevrimdışıyken:** Telefon PC'nin son konumunun yerel kopyasını tutar; PC kapalıyken zaman, doğruluk ve harita bağlantısıyla gösterir. Canlı takip değildir; paylaşım kapatılınca sunucudaki kayıt silinir, çevrimdışı telefondaki kopya yeniden bağlantı kurulduğunda temizlenir.
+- **Windows'u kapat / yeniden başlat:** ⏻ menüsü kimliği doğrulanmış, kilidi açık oturum ve açık uzaktan kontrol gerektirir. İşlem onaylanır; iptal için 30 saniye verilir. Kaydedilmemiş çalışma kapanmayı engelleyebilir.
+- **Uzaktan açma:** Kablolu Ethernet kartının MAC/ağ bilgileri ve ayrı Wake-on-LAN yardımcısının HTTPS adresi kaydedilebilir. PC elektriğe bağlı kalmalı; BIOS/UEFI ve ağ kartı açılmayı desteklemelidir. Aynı ağdaki yardımcı veya uygun router açık kalmalıdır. Ethernet tek başına tam kapalı PC'nin açılmasını garanti etmez; sıradan, yalnızca Wi-Fi bağlantısı bu kurulumun yerine geçmez.
+- **Cihazları bul:** Son izinli telefon/tablet veya PC konumu, ölçüm zamanı ve doğruluk bilgisiyle görülür; ses çaldırma isteği gönderilebilir. Ayrı tarayıcı/sistem izni gerekir ve ilgili sayfa açıkken güncellenir.
+- **PC çevrimdışıyken:** Tarayıcı/PWA yedek sayfası kayıtlı açma bağlantısını, seçilen ağ bilgilerini ve son PC konumunu gösterir. Önceden çevrimiçi ziyaret ve tarayıcı kaydının korunması gerekir; canlı takip değildir. Yardımcı bağlantısını ayrıca yer imlerine ekleyin.
+- **Kararlılık ve görünüm:** Codex RPC toparlanması, zaman aşımı temizliği ve bildirim kancası zincirleme düzeltmeleri; yeni masaüstü, Android ve web simgeleri. Yerel uygulama simgesi, ilgili platformun yeni paketi yayımlandığında güncellenir.
 
-Konum için tarayıcı ve sistem izni gerekir; yalnızca sayfa çalışırken güncellenir.
+[Windows v0.3.14 ön sürümü](https://github.com/beyzakararti/sabreza-view-international/releases/tag/v0.3.14) · [Sürüm ve doğrulama notları](docs/release-v0.3.14.md#turkce) · [Uzaktan açma kurulumu](docs/remote-power.md#turkce)
 
+<img src="docs/screenshots/power-tr.png" width="720" alt="Örnek Ethernet bilgileriyle gerçek Türkçe PC güç menüsü">
+
+*Gerçek uygulama arayüzü, simüle bağlantı ve ağ verileriyle gösterilmiştir; bu görüntü için fiziksel kapatma/açma yapılmamıştır. Güç menüsü bağlı ana bilgisayarı yönetir; filo görünümüne cihaz başına güç komutu eklemez.*
 ## v0.3.13 yenilikleri
 
 - Ekran ve filo kontrolüne hızlı **Tab** ve **Enter** tuşları eklendi. Yatay tam ekranda soldaki tuşlar sağdaki araç çubuğundan ince bir şeride daraltılabilir.
@@ -48,37 +56,38 @@ Uygulamadaki açıklamayı kabul ederseniz operatör, uygulamanın desteklediği
 
 ## İndir
 
+**Güncel Windows ön sürümü:** [v0.3.14 kurulum dosyası](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/Sabreza-View-Windows-x64-Setup.exe) · [v0.3.14 dosya özetleri](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/SHA256SUMS.txt). Aşağıdaki tablo mevcut v0.3.13 kararlı sürümüne aittir.
+
 | Platform | Download |
 |---|---|
-| Windows 10/11 (x64) | [Sabreza-View-Windows-x64-Setup.exe](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Windows-x64-Setup.exe) |
-| macOS Apple Silicon | [Sabreza-View-macOS-AppleSilicon.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-macOS-AppleSilicon.dmg) |
-| macOS Intel | [Sabreza-View-macOS-Intel.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-macOS-Intel.dmg) |
-| Linux Debian/Ubuntu | [Sabreza-View-Linux-amd64.deb](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Linux-amd64.deb) |
-| Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Linux-x86_64.rpm) |
-| Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/Sabreza-View-Android.apk) |
+| Windows 10/11 (x64) | [Sabreza-View-Windows-x64-Setup.exe](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Windows-x64-Setup.exe) |
+| macOS Apple Silicon | [Sabreza-View-macOS-AppleSilicon.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-macOS-AppleSilicon.dmg) |
+| macOS Intel | [Sabreza-View-macOS-Intel.dmg](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-macOS-Intel.dmg) |
+| Linux Debian/Ubuntu | [Sabreza-View-Linux-amd64.deb](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-amd64.deb) |
+| Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-x86_64.rpm) |
+| Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk) |
 
 **Android:** telefon istemcisi International adı ve uygulama kimliğiyle v0.3.13 olarak yeniden derlendi.
 
-[Sürüm geçmişi](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256 özetleri](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/SHA256SUMS.txt)
+[Sürüm geçmişi](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256 özetleri](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 
 **Sabreza View International**, kullanıcılar için dağıtılan sürümdür. Kişisel kurulumun onayını veya eşleşmesini devralmaz. Windows ana masaüstü hedeftir. macOS deneyseldir; macOS'un Ekran Kaydı / Erişilebilirlik izinleri ayrıca gerekir. **Linux'ta ekran paylaşımı yoktur. Android telefon istemcisidir; telefon izleme kurucusu değildir.**
 
 ## Kurulum ve onay
 
-1. Uygun paketi indirip SHA-256 özetini [SHA256SUMS.txt](https://github.com/beyzakararti/sabreza-view-international/releases/latest/download/SHA256SUMS.txt) ile karşılaştırın.
+1. Uygun paketi indirip SHA-256 özetini [SHA256SUMS.txt](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt) ile karşılaştırın.
 2. Kurup uygulamayı açın. Operatör adını, uzaktan erişim kapsamını ve bağlantıyı kesme açıklamasını okuyun.
 3. İstiyorsanız **Kabul et**, istemiyorsanız **Reddet** seçin. Bu kayıt için katılım anahtarı, eşleştirme PIN'i, Tailscale girişi veya Cloudflare hesabı istenmez.
 4. Onaydan ve başarılı bağlantıdan sonra bilgisayar operatörün merkezinde görünür. İki bilgisayar internete bağlı, merkez çalışır durumda olmalıdır. Kayıt başarısızsa hata gösterilir; bağlantı düzeldikten sonra yeniden deneyin.
 5. Durdurmak için kurulu bilgisayarda onay sayfasını (`http://127.0.0.1:7377/consent`) açıp **Bağlantıyı kes** seçin. Yalnızca pencereyi kapatmak onayı geri çekmek değildir.
 
-## Kurulum sözleşmesi güncellemesi — henüz yayımlanmadı
+## Windows v0.3.14 kurulum koşulları
 
-Sonraki Windows kurucusu, genel kullanım koşullarını kurulum sihirbazının içinde küçük, okunabilir ve kaydırılabilir bir metin olarak gösterecek şekilde yapılandırıldı. Metin programın kullanımı, kullanıcı sorumlulukları ve hizmet sınırlarıyla başlar. Kararti is Watching üzerinden yönetilen erişim, erişimin kapsamı ve onayı geri çekme yöntemi sonraki bir bölümde açıklanır.
+Güncellenmiş Windows ön sürümünde genel koşullar, yerel kurulum sihirbazında küçük ve kaydırılabilir bir metin olarak bulunur. Programın kullanımı, kullanıcı sorumlulukları ve hizmet sınırlarıyla başlar; ardından Kararti is Watching üzerinden yönetilen erişimi ve onayı geri çekmeyi açıklar.
 
-Kurulum koşullarını kabul etmek bilgisayarı merkeze kaydetmez ve uzaktan erişim izni vermez. Yönetilen kurulumlarda ilk açılıştaki ayrı ve açık onay, **Reddet** ve **Bağlantıyı kes** seçenekleri korunur. Onay kutusu başlangıçta seçili değildir. Kişisel sürüm ayrı kalır.
+Kurulum koşullarını kabul etmek PC'yi merkeze kaydetmez veya uzaktan erişim izni vermez. İlk açılıştaki ayrı onay kutusu seçili başlamaz; **Reddet** ve **Bağlantıyı kes** korunur. Kişisel kurulumun kimliği ve verileri ayrıdır. Kurucu kod imzasızdır; Windows uyarısı çıkabilir.
 
-Bu bir kaynak güncellemesidir; bu değişiklik için yeni kurucu derlenmedi veya yayımlanmadı. Yukarıdaki indirmeler mevcut sürüm davranışını korur. Yayımdan önce gerçek Windows kurulum akışı ve ilk açılış onayı doğrulanmalıdır. Eski v0.3.12 onay ekranları yeni sihirbazı göstermediğinden güncel anlatımdan çıkarıldı. Bkz. [yayın devri](docs/release-handoff.md).
-
+Kurulum dosyası yerelde derlendi; otomatik onay testleri geçti. Temiz test bilgisayarında kurulum, yükseltme/kaldırma ve gerçek kayıt denemesi henüz yapılmadı. [v0.3.14 doğrulama ve sınırları](docs/release-v0.3.14.md#turkce). v0.3.13 kararlı indirmeleri önceki davranışlarını korur.
 ## Bağlantı ve gizlilik
 
 Bağlantı aracı pakete dahildir ve derlemede özeti doğrulanır. Masaüstü bağlantısı dışarı doğru açılan Cloudflare Tunnel üzerinden, merkez kaydı Tailscale Funnel geçidi üzerinden ilerler. Bu hizmetler bağlantı trafiğini taşır. Merkezin yönetim ekranı kayıt geçidi üzerinden yayımlanmaz.
