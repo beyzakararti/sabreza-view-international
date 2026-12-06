@@ -9,6 +9,22 @@
 
 **Turn on:** this is Wake-on-LAN, not a software replacement for the physical power button on every computer. The documented setup uses a **wired Ethernet** connection, mains/standby power, a compatible network adapter and BIOS/UEFI wake settings. Support differs between sleep, hibernation, Fast Startup and complete shutdown. Check the computer manufacturer's instructions. Ethernet by itself is insufficient; an ordinary Wi-Fi-only connection is not supported by this setup. See [Microsoft's power-state limitations](https://learn.microsoft.com/en-us/troubleshoot/windows-client/deployment/wake-on-lan-feature) and [Intel's adapter setup guidance](https://www.intel.com/content/www/us/en/support/articles/000059062/ethernet-products.html).
 
+<a id="phone-en"></a>
+### Quick start: power on from your phone
+
+If you set it up this way, you can switch on a fully shut-down PC with Wake-on-LAN from your phone while it is on the same home Wi-Fi. No helper device is needed for this home-network case.
+
+1. **Cable and power:** connect the PC's built-in Ethernet port to a router LAN port and keep the PC on mains power. Laptops usually do not wake on battery.
+2. **BIOS/UEFI:** enable *Wake on LAN* / *Power On by PCI-E* if the firmware offers it. Without it, wake may only work from sleep.
+3. **Windows:** Device Manager → Ethernet adapter → *Power Management*: allow this device to wake the computer. *Advanced*: enable *Wake on Magic Packet* and, where offered, *Shutdown Wake-On-LAN*. Turn off **Fast Startup** (Control Panel → Power Options → *Choose what the power buttons do*).
+4. **Network details:** open **⏻ → Remote power-on setup**, select the physical Ethernet adapter and save its details on the phone (MAC, IPv4, broadcast address, UDP port 9). Reserve that IP address for the PC on the router.
+5. **Phone app:** on iPhone install **Mocha WOL** (free, App Store); on Android, *Wake On Lan* by Mike Webb. Add a device with the Ethernet MAC (for example `AA:BB:CC:DD:EE:FF`), the broadcast address (for example `192.168.1.255`) and port `9`. On iPhone, allow the **Local Network** permission when asked, otherwise iOS blocks the packet.
+6. **Test** with the phone on home Wi-Fi and someone next to the PC: first from sleep, then after a full shutdown.
+
+The broadcast address only works inside the home network. From mobile data, use a VPN on the router or the helper described next. After boot, the app reconnects only if its automatic startup is enabled.
+
+### With an always-on helper (also away from home)
+
 1. While the PC is online, open **⏻ → Remote power-on setup**, select the physical Ethernet adapter and save its network details on the phone. Check the MAC, IPv4, subnet mask and calculated broadcast address. Saving them does not enable BIOS wake.
 2. Set up an **always-on helper in the PC's LAN**, such as a NAS, Raspberry Pi or another computer. A separately configured router with authenticated Wake-on-LAN can be an alternative. The helper must still be reachable after the target PC turns off.
 3. Use the [standalone helper package](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/Sabreza-View-Wake-Helper.zip) and the [helper instructions below](#helper). It needs Node.js 22+ and no npm dependencies. Give it a stable HTTPS address through a proxy or tunnel on the helper. Save that address in the phone's power menu; enter the helper's separate key only on its own page.
@@ -25,6 +41,22 @@ For browser/PWA offline use, visit the updated page online first, save the helpe
 
 **Einschalten:** Wake-on-LAN benötigt bei dieser Einrichtung **kabelgebundenes Ethernet**, Stromversorgung im Standby sowie passende BIOS/UEFI- und Netzwerkkartenfunktionen. Ruhezustand, Energiesparen, Schnellstart und vollständiges Herunterfahren können sich unterschiedlich verhalten. Ethernet allein garantiert das Aufwecken nicht; gewöhnliches WLAN allein ersetzt diese Einrichtung nicht. Beachten Sie die [Microsoft-Hinweise zu Energiezuständen](https://learn.microsoft.com/en-us/troubleshoot/windows-client/deployment/wake-on-lan-feature) und [Intel-Anleitung](https://www.intel.com/content/www/us/en/support/articles/000059062/ethernet-products.html).
 
+<a id="phone-de"></a>
+### Schnellstart: Einschalten mit dem Telefon
+
+So eingerichtet können Sie einen vollständig heruntergefahrenen PC per Wake-on-LAN vom Telefon aus einschalten, solange das Telefon im selben Heim-WLAN ist. Für diesen Fall im Heimnetz ist kein Helfergerät nötig.
+
+1. **Kabel und Strom:** Den eingebauten Ethernet-Anschluss des PCs mit einem LAN-Port des Routers verbinden und den PC am Stromnetz lassen. Laptops wachen im Akkubetrieb meist nicht auf.
+2. **BIOS/UEFI:** *Wake on LAN* / *Power On by PCI-E* aktivieren, falls vorhanden. Ohne diese Option funktioniert oft nur das Aufwecken aus dem Energiesparmodus.
+3. **Windows:** Geräte-Manager → Ethernet-Adapter → *Energieverwaltung*: Gerät darf den Computer reaktivieren. *Erweitert*: *Wake on Magic Packet* und, falls vorhanden, *Shutdown Wake-On-LAN* aktivieren. **Schnellstart** deaktivieren (Systemsteuerung → Energieoptionen → *Auswählen, was beim Drücken des Netzschalters geschehen soll*).
+4. **Netzwerkdaten:** Im **⏻-Menü** den physischen Ethernet-Adapter wählen und die Daten auf dem Telefon speichern (MAC, IPv4, Broadcast-Adresse, UDP-Port 9). Diese IP-Adresse im Router für den PC reservieren.
+5. **Telefon-App:** Auf dem iPhone **Mocha WOL** (kostenlos, App Store), auf Android *Wake On Lan* von Mike Webb installieren. Gerät mit Ethernet-MAC (z. B. `AA:BB:CC:DD:EE:FF`), Broadcast-Adresse (z. B. `192.168.1.255`) und Port `9` anlegen. Auf dem iPhone die Berechtigung **Lokales Netzwerk** erlauben, sonst blockiert iOS das Paket.
+6. **Testen** im Heim-WLAN mit einer Person am PC: zuerst aus dem Energiesparmodus, dann nach vollständigem Herunterfahren.
+
+Die Broadcast-Adresse funktioniert nur im Heimnetz. Über Mobilfunk sind ein VPN auf dem Router oder der nachfolgend beschriebene Helfer nötig. Nach dem Start verbindet sich die App nur bei aktiviertem Autostart erneut.
+
+### Mit dauerhaft eingeschaltetem Helfer (auch unterwegs)
+
 1. Bei eingeschaltetem PC im ⏻-Menü den physischen Ethernet-Adapter auswählen und MAC, IPv4, Netzmaske und Broadcast-Adresse auf dem Telefon speichern. Dies aktiviert keine BIOS-Einstellung.
 2. Einen **dauerhaft eingeschalteten Helfer im selben LAN** einrichten, etwa NAS, Raspberry Pi oder zweiten PC. Ein separat eingerichteter Router mit authentifiziertem Wake-on-LAN ist ebenfalls möglich. Der Helfer muss bei ausgeschaltetem Ziel-PC erreichbar bleiben.
 3. Das [Helferpaket](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/Sabreza-View-Wake-Helper.zip) benötigt Node.js 22+ ohne npm-Abhängigkeiten; [technische Einrichtung](#helper). Proxy/Tunnel laufen auf dem Helfer. Seine stabile HTTPS-Adresse im Telefon speichern und den gesonderten Schlüssel nur auf der Helferseite eingeben.
@@ -40,6 +72,22 @@ Die Browser-/PWA-Offlineseite erfordert einen vorherigen Online-Besuch und erhal
 **Kapatma/yeniden başlatma:** Bağlı Windows ana bilgisayarının ⏻ menüsünü açın; oturum kilidini kaldırıp uzaktan kontrolü etkinleştirin. Çalışmanızı kaydedin, işlemi seçip onaylayın. İptal için 30 saniyeniz vardır. Süre dolmadan yetki kaldırılır veya kontrol kapatılırsa komut iptal edilir. Kaydedilmemiş uygulamalar zorla kapatılmaz. Yeniden başlatınca uygulamanın açılması için Windows oturumu gerekebilir.
 
 **Açma:** Her bilgisayarda fiziksel güç düğmesinin yerini alan bir özellik değildir. Buradaki Wake-on-LAN kurulumu **kablolu Ethernet**, beklemede elektrik beslemesi, uyumlu ağ kartı ve BIOS/UEFI açma ayarları gerektirir. Uyku, hazırda bekletme, Hızlı Başlatma ve tam kapanma desteği farklı olabilir. Ethernet tek başına yeterli değildir; sıradan yalnızca Wi-Fi bağlantısı bu kurulumu karşılamaz. [Microsoft güç durumu açıklaması](https://learn.microsoft.com/en-us/troubleshoot/windows-client/deployment/wake-on-lan-feature) ve [Intel ağ kartı yönergesi](https://www.intel.com/content/www/us/en/support/articles/000059062/ethernet-products.html).
+
+<a id="phone-tr"></a>
+### Hızlı kurulum: telefondan açma
+
+Böyle kurarsanız, telefonunuz aynı ev Wi-Fi ağındayken tamamen kapalı PC'yi Wake-on-LAN ile açabilirsiniz. Ev ağında bunun için ayrı bir yardımcı cihaz gerekmez.
+
+1. **Kablo ve elektrik:** PC'nin kendi Ethernet girişini router'ın LAN portuna bağlayın ve PC'yi prizde bırakın. Laptoplar pildeyken genelde açılmaz.
+2. **BIOS/UEFI:** varsa *Wake on LAN* / *Power On by PCI-E* seçeneğini açın. Bu seçenek yoksa yalnızca uykudan uyanma çalışabilir.
+3. **Windows:** Aygıt Yöneticisi → Ethernet kartı → *Güç Yönetimi*: bu aygıtın bilgisayarı uyandırmasına izin verin. *Gelişmiş*: *Wake on Magic Packet* (Sihirli Paket Eşleştirme Uyanması) ve varsa *Shutdown Wake-On-LAN* ayarını açın. **Hızlı Başlatma**'yı kapatın (Denetim Masası → Güç Seçenekleri → *Güç düğmelerinin yapacaklarını seçin*).
+4. **Ağ bilgileri:** **⏻ → Uzaktan açma kurulumu** bölümünden fiziksel Ethernet kartını seçip bilgileri telefona kaydedin (MAC, IPv4, yayın adresi, UDP 9 portu). Router'da bu IP adresini PC'ye ayırın.
+5. **Telefon uygulaması:** iPhone'da **Mocha WOL** (ücretsiz, App Store), Android'de Mike Webb'in *Wake On Lan* uygulamasını kurun. Ethernet MAC adresi (örneğin `AA:BB:CC:DD:EE:FF`), yayın adresi (örneğin `192.168.1.255`) ve `9` portuyla cihaz ekleyin. iPhone **Yerel Ağ** izni isterse izin verin; yoksa iOS paketi engeller.
+6. **Deneyin:** telefon ev Wi-Fi'ındayken ve PC'nin yanında biri varken önce uykudan, sonra tam kapanmadan açmayı test edin.
+
+Yayın adresi yalnızca ev ağının içinde çalışır. Mobil veriden açmak için router'da VPN ya da sonraki adımlarda anlatılan yardımcı gerekir. PC açıldıktan sonra uygulama, otomatik başlatma açıksa yeniden bağlanır.
+
+### Sürekli açık yardımcıyla (ev dışından da)
 
 1. PC açıkken **⏻ → Uzaktan açma kurulumu** bölümünden fiziksel Ethernet kartını seçin. MAC, IPv4, alt ağ maskesi ve yayın adresini kontrol edip telefona kaydedin. Kaydetmek BIOS'ta açma desteğini etkinleştirmez.
 2. PC ile **aynı yerel ağda sürekli açık bir yardımcı** kurun: NAS, Raspberry Pi veya ikinci bilgisayar olabilir. Ayrı yapılandırılmış, kimlik doğrulamalı Wake-on-LAN özelliği olan router da kullanılabilir. Hedef PC kapalıyken yardımcı erişilebilir kalmalıdır.
