@@ -2,6 +2,12 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
+**Änderung im Quellcode · Noch nicht veröffentlicht**
+
+Die Integration von Kararti is Watching wurde aus dem International-Quellcode entfernt. Der aktualisierte Server widerruft alte Betreibersitzungen und behält manuell gekoppelte Geräte bei. Codex und Claude melden den Start und den erfolgreichen Abschluss einer Aufgabe getrennt.
+
+**Die Downloads bleiben unverändert.** Für die Desktop-Pakete v0.3.13 und die Windows-Vorabversion v0.3.14 gilt weiterhin die unten beschriebene Betreiberzustimmung. Installierte Anwendungen erhalten diese Änderungen nicht automatisch.
+
 ## Ihr leistungsstarker Arbeitsplatz begleitet Sie
 
 Lassen Sie Ihren PC, Ihre Projekte und Server zu Hause weiterarbeiten und bleiben Sie über Telefon oder Tablet verbunden. Prüfen Sie im Café den Systemzustand, lesen Sie am Meer das Ergebnis einer fertigen Aufgabe, holen Sie unterwegs eine Datei und arbeiten Sie dort weiter, wo Sie aufgehört haben. Ihre eingerichtete Entwicklungsumgebung bleibt erreichbar, ohne das Projekt auf ein anderes Gerät umzuziehen, die Umgebung neu einzurichten oder den gesamten Arbeitsplatz mitzunehmen.

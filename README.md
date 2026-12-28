@@ -2,6 +2,12 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
+**Source update · Not yet released**
+
+The International source no longer includes the Kararti is Watching integration. A server running the updated code revokes old operator sessions and preserves manually paired devices. Codex and Claude now announce task starts and successful completions separately.
+
+**Existing downloads are unchanged.** The v0.3.13 desktop packages and v0.3.14 Windows pre-release still use the operator consent flow described below. This source update does not change installed applications automatically.
+
 ## Take your powerful workspace with you
 
 Keep your home PC, projects and servers working while you stay connected from a phone or tablet. Check system health over coffee, review a completed task by the sea, retrieve a file while travelling, and pick up your project where you left it. Reach the development environment you already prepared without moving the project to another device, rebuilding the setup or carrying your entire workstation.

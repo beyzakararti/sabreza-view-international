@@ -2,6 +2,12 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
+**Kaynak kod güncellemesi · Henüz yayımlanmadı**
+
+International kaynak kodundan Kararti is Watching entegrasyonu kaldırıldı. Bu kodla çalışan sunucu eski operatör oturumlarını iptal eder ve elle eşleştirilmiş cihazları korur. Codex ve Claude bildirimleri artık görev başladığında “göreve başladı”, başarıyla bittiğinde “görevini tamamladı” diyor.
+
+**Mevcut indirmeler değişmedi.** v0.3.13 masaüstü ve v0.3.14 Windows paketleri hâlâ aşağıdaki operatör onayı akışını kullanıyor. Bu değişiklikler kurulu uygulamalara otomatik olarak uygulanmaz.
+
 ## Güçlü çalışma alanınız her yerde yanınızda
 
 Evdeki güçlü PC'niz, projeleriniz ve sunucularınız çalışmaya devam ederken siz telefonunuz veya tabletinizle bağlantıda kalın. Kafede bir kahve molasında sistem durumuna bakın, deniz kenarında tamamlanan görevin sonucunu okuyun, seyahatte gerekli dosyayı alın ve projenize kaldığınız yerden devam edin. Projeyi başka bir cihaza taşımadan, geliştirme ortamını yeniden kurmadan ve tüm ekipmanı yanınızda götürmeden, hazır çalışma alanınıza uzaktan ulaşın.

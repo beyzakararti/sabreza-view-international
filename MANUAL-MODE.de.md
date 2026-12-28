@@ -1,4 +1,4 @@
-> Archivierte Anleitung f?r den pers?nlichen Modus. Aktuelle Downloads verwenden die ausdr?ckliche Betreiber-Zustimmung aus [README.de.md](README.de.md). Die folgenden Netzwerk- und PIN-Zusicherungen gelten nur f?r den ?lteren selbstverwalteten Modus.
+> Archivierte Anleitung für den persönlichen Modus. Für die veröffentlichten Desktop-Pakete gilt [Installation und Zustimmung](README.de.md#installation-und-zustimmung). Die folgenden Netzwerk- und PIN-Einstellungen betreffen den früheren persönlichen Modus.
 
 <p align="center"><img src="docs/title.svg" alt="sabreza-view international – Ihr PC in der Tasche"></p>
 

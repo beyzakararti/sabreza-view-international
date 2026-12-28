@@ -1,4 +1,4 @@
-> Ar?ivlenmi? ki?isel kullan?m rehberi. G?ncel indirmeler [README.tr.md](README.tr.md) i?indeki a??k operat?r onay? ak???n? kullan?r. A?a??daki a? ve PIN g?venceleri yaln?zca eski ki?isel moda aittir; g?ncel y?netilen kurulumlar i?in ge?erli de?ildir.
+> Arşivlenmiş kişisel kullanım rehberi. Yayımlanmış masaüstü paketleri için [kurulum ve onay](README.tr.md#kurulum-ve-onay) bölümünü okuyun. Bu rehberdeki ağ ve PIN ayarları eski kişisel moda aittir.
 
 <p align="center"><img src="docs/title.svg" alt="sabreza-view international – PC'niz cebinizde"></p>
 
