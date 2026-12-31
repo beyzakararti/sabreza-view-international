@@ -2,7 +2,11 @@
 
 2 December 2026 · Windows pre-release update
 
-Source revision: `b3b1288c436dbfdf124dab0510977722f1ce1c19`. Package SHA-256 values are in the release's `SHA256SUMS.txt`; build scope is in `BUILD-INFO.json`.
+**[Download Android APK · Android APK’sını indir · Android-APK herunterladen](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/Sabreza-View-Android-v0.3.13-arm64.apk)**
+
+Sabreza View International · **v0.3.13** · Android 7.0+ · ARM64 · 12.5 MiB · [SHA-256](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.14/Sabreza-View-Android-v0.3.13-arm64.apk.sha256)
+
+This is the signed stable Android client from v0.3.13. The Windows pre-release and Wake helper have separate checksums in `SHA256SUMS.txt`. See `BUILD-INFO.json` for the Windows build from `b3b1288c436dbfdf124dab0510977722f1ce1c19`.
 
 [English](#english) · [Deutsch](#deutsch) · [Türkçe](#turkce) · [Power setup](remote-power.md)
 

@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
+**[Android-APK herunterladen](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk)** · Signierte Smartphone-App · v0.3.13 · Android 7.0+ · ARM64 · 12.5 MiB
+
 **Änderung im Quellcode · Noch nicht veröffentlicht**
 
 Die Integration von Kararti is Watching wurde aus dem International-Quellcode entfernt. Der aktualisierte Server widerruft alte Betreibersitzungen und behält manuell gekoppelte Geräte bei. Codex und Claude melden den Start und den erfolgreichen Abschluss einer Aufgabe getrennt.
@@ -71,7 +73,7 @@ Wenn Sie die Erklärung in der App akzeptieren, kann der Betreiber im Rahmen der
 | Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-x86_64.rpm) |
 | Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk) |
 
-**Android:** Der Smartphone-Client wurde als v0.3.13 mit dem International-Namen und einer eigenen App-Identität neu gebaut.
+**Android** · Öffnen Sie die heruntergeladene APK auf dem Android-Gerät und tippen Sie auf **Installieren**. Wenn der PC für die manuelle Kopplung eingerichtet ist, wählen Sie in Sabreza View International **QR-Code scannen** und scannen Sie den Code auf dem PC. [SHA-256](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 
 [Versionen](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256-Prüfsummen](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 

@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
+**[Download Android APK](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk)** · Signed phone client · v0.3.13 · Android 7.0+ · ARM64 · 12.5 MiB
+
 **Source update · Not yet released**
 
 The International source no longer includes the Kararti is Watching integration. A server running the updated code revokes old operator sessions and preserves manually paired devices. Codex and Claude now announce task starts and successful completions separately.
@@ -63,7 +65,7 @@ The December update brings the personal edition's power controls and Codex relia
 | Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-x86_64.rpm) |
 | Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk) |
 
-**Android:** the phone client is rebuilt as v0.3.13 with the International name and application identity.
+**Android** · On your Android phone, download and open the APK, then tap **Install**. For a PC configured for manual pairing, open Sabreza View International, choose **Scan QR code** and scan the code on the PC. [SHA-256](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 
 [Release history](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256 checksums](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 

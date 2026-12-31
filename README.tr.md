@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
+**[Android APK’sını indir](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk)** · İmzalı telefon uygulaması · v0.3.13 · Android 7.0+ · ARM64 · 12.5 MiB
+
 **Kaynak kod güncellemesi · Henüz yayımlanmadı**
 
 International kaynak kodundan Kararti is Watching entegrasyonu kaldırıldı. Bu kodla çalışan sunucu eski operatör oturumlarını iptal eder ve elle eşleştirilmiş cihazları korur. Codex ve Claude bildirimleri artık görev başladığında “göreve başladı”, başarıyla bittiğinde “görevini tamamladı” diyor.
@@ -71,7 +73,7 @@ Uygulamadaki açıklamayı kabul ederseniz operatör, uygulamanın desteklediği
 | Linux RPM | [Sabreza-View-Linux-x86_64.rpm](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Linux-x86_64.rpm) |
 | Android (ARM64) | [Sabreza-View-Android.apk](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/Sabreza-View-Android.apk) |
 
-**Android:** telefon istemcisi International adı ve uygulama kimliğiyle v0.3.13 olarak yeniden derlendi.
+**Android** · APK’yı Android telefonunuza indirip açın ve **Yükle**’ye dokunun. Bilgisayarınızda elle eşleştirme açıksa Sabreza View International’da **QR kodu tara**’ya dokunun ve bilgisayardaki kodu okutun. [SHA-256](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 
 [Sürüm geçmişi](https://github.com/beyzakararti/sabreza-view-international/releases) · [SHA256 özetleri](https://github.com/beyzakararti/sabreza-view-international/releases/download/v0.3.13/SHA256SUMS.txt)
 
